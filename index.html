@@ -1117,6 +1117,8 @@ function view() {
   if (t) h += `<select data-chg="switch" title="Switch tournament">${S.db.tournaments.map(x => `<option value="${x.id}" ${x.id === t.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>`;
   h += `<div class="spacer"></div>`;
   if (t) h += `<button class="btn sm" data-act="undo" title="Undo last change">↶ Undo</button>`;
+  if (t && ghHasToken()) { const gs = ghStatus(t), need = gs !== 'synced'; h += `<button class="btn sm ${need ? 'primary' : ''}" data-act="ghpush" title="Save this tournament's JSON to GitHub">⬆ Update${need ? ' •' : ''}</button>`; }
+  h += `<button class="btn sm" data-act="gh" title="GitHub sync">☁ GitHub</button>`;
   h += `<button class="btn sm" data-act="theme">${S.db.theme === 'dark' ? '☀ Light' : '🌙 Dark'}</button></header>`;
   if (!t) return h + `<main>${homeView()}</main>`;
   const val = validate(t); const nerr = val.filter(v => v.lvl === 'error').length;
@@ -1164,7 +1166,7 @@ const emptyBox = (icon, title, body) => `<div class="empty"><div class="big">${i
 /* ---------- home ---------- */
 function homeView() {
   const L = S.db.tournaments;
-  let h = `<div class="card"><div class="card-h"><div style="flex:1"><h2 style="font-size:24px">Your tournaments</h2><div class="muted">Build any football competition — leagues, cups, group stages, league phases and brackets. Fixtures, tables, brackets and stats update themselves as you enter results.</div></div><button class="btn primary" data-act="new">＋ New tournament</button><button class="btn" data-act="import">Import JSON</button></div></div>`;
+  let h = `<div class="card"><div class="card-h"><div style="flex:1"><h2 style="font-size:24px">Your tournaments</h2><div class="muted">Build any football competition — leagues, cups, group stages, league phases and brackets. Fixtures, tables, brackets and stats update themselves as you enter results.</div></div><button class="btn primary" data-act="new">＋ New tournament</button><button class="btn" data-act="import">Import JSON</button></div></div>` + ghHomeCard();
   if (!L.length) {
     h += `<div class="card">${emptyBox('🏟️', 'No tournaments yet', 'Pick a preset (World Cup, Champions League, Premier League, simple knockout…) or build a custom format from scratch.')}<div class="row" style="justify-content:center"><button class="btn primary" data-act="new">＋ Create your first tournament</button></div></div>`;
     return h;
@@ -1785,6 +1787,7 @@ V.data = t => {
   return `<div class="grid g2"><div class="card"><h2 class="mb">Export & import</h2><div class="row mb"><button class="btn primary" data-act="exjson">Export this tournament (JSON)</button><button class="btn" data-act="exall">Export everything</button><button class="btn" data-act="import">Import JSON</button></div>
     <div class="row"><button class="btn" data-act="excsv">Fixtures & results (CSV)</button><button class="btn" data-act="exstand">Standings (CSV)</button><button class="btn" data-act="exscorers">Scorers (CSV)</button><button class="btn" data-act="print">🖨 Print this page</button></div>
     <div class="hint mt">Your data lives in this browser’s storage. Export a JSON backup now and then — it also lets you move a tournament to another device.</div></div>
+    ${ghDataCard(t)}
     <div class="card"><h2 class="mb">Maintenance</h2><div class="row"><button class="btn" data-act="clearres" ${played ? '' : 'disabled'}>Clear all results (keep fixtures)</button><button class="btn danger" data-act="clearfix" ${t.matches.length ? '' : 'disabled'}>Delete all fixtures</button><button class="btn" data-act="dup" data-id="${t.id}">Duplicate tournament</button><button class="btn danger" data-act="del" data-id="${t.id}">Delete tournament</button></div></div></div>
     <div class="card"><h2 class="mb">How it fits together</h2><div class="muted" style="line-height:1.6">
     <p>A tournament is a chain of <b>stages</b>. Each stage is a <b>league</b>, a set of <b>groups</b>, a single <b>league phase</b> (every team plays N different opponents, like the new Champions League) or a <b>knockout</b>. Later stages list <b>qualification rules</b> (“top 2 of each group”, “table positions 9–24”, “best 8 third-placed”, “winners of the play-off stage”).</p>
@@ -1819,6 +1822,7 @@ function modalHtml() {
   const cancel = '<button class="btn" data-act="closemodal">Cancel</button>';
   switch (m.kind) {
     case 'new': return wizardHtml();
+    case 'gh': return wrap('☁ GitHub sync', ghBody(m), '<button class="btn" data-act="closemodal">Close</button>', 'lg');
     case 'preset': return `<div class="ov" id="ov-main"><div class="modal lg"><div class="mh"><h3>Replace format with a preset</h3><button class="btn sm ghost" data-act="closemodal">✕</button></div><div class="mb2">${[...new Set(PRESETS.map(p => p.cat))].map(c => `<div class="cat">${esc(c)}</div><div class="presets">${PRESETS.filter(p => p.cat === c).map(p => `<div class="pcard" data-act="presetpick" data-id="${p.id}"><span class="ic">${p.icon}</span><b>${esc(p.name)}</b><small>${esc(p.desc)}</small></div>`).join('')}</div>`).join('')}</div></div></div>`;
     case 'mm': return mmHtml(t);
     case 'bulk': return wrap('Bulk add teams', `<p class="muted small">One team per line. Optionally add a short code and colour: <kbd>Name, ABC, #ff8800</kbd></p><textarea data-chg="mtxt" data-k="text" rows="12" placeholder="Arsenal, ARS&#10;Chelsea, CHE&#10;Liverpool">${esc(m.text)}</textarea><label class="row mt" style="gap:6px"><input type="checkbox" data-chg="mtxt" data-k="replace" ${m.replace ? 'checked' : ''}> Replace the current team list</label>`, `${cancel}<button class="btn primary" data-act="bulksave">Add teams</button>`, 'sm');
@@ -1935,10 +1939,244 @@ A.mmsave = () => {
   const sc = out.find(r => r.events.length && r.hg != null); if (sc) { const g = eventGoals(Object.assign({}, IDX(t2).m.get(sc.id))); const m = IDX(t2).m.get(sc.id); if (g.h !== m.hg || g.a !== m.ag) toast('Saved — note the listed goals (' + g.h + '–' + g.a + ') don’t match the score (' + m.hg + '–' + m.ag + ').'); }
 };
 
+/* =====================================================================
+   GITHUB SYNC — no back-end. The browser talks straight to the GitHub
+   Contents API. One JSON file per tournament lives in a folder of your
+   repository (default: data/). Everyone can read; only a browser that holds
+   your personal access token can write.
+   ===================================================================== */
+const GH_KEY = 'matchday-github-v1', GH_SYNC_KEY = 'matchday-github-sync-v1';
+/* Shared, site-wide settings. The token is NOT stored in the repository: the Netlify build replaces the
+   placeholder below with the GH_TOKEN environment variable (see netlify.toml). Without it the site is read-only. */
+const GH_DEFAULTS = { owner: 'sOuL2000s', repo: 'THE-ULTIMATE-TOURNAMENT-MANAGER', branch: 'main', folder: 'data', token: '__GH_TOKEN__', skipBuild: true };
+const GH = { cfg: Object.assign({}, GH_DEFAULTS), sync: {}, remote: null, err: '', busy: '', status: '' };
+try { localStorage.removeItem(GH_KEY); } catch (e) { }            // old per-browser settings are no longer used
+try { GH.sync = JSON.parse(localStorage.getItem(GH_SYNC_KEY)) || {}; } catch (e) { }
+const ghSaveSync = () => { try { localStorage.setItem(GH_SYNC_KEY, JSON.stringify(GH.sync)); } catch (e) { } };
+const ghFolder = () => String(GH.cfg.folder || '').trim().replace(/^\/+|\/+$/g, '');
+const ghJoin = name => (ghFolder() ? ghFolder() + '/' : '') + name;
+const ghFp = t => { const s = JSON.stringify(t); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return h + ':' + s.length; };
+const ghB64 = s => { const b = new TextEncoder().encode(s); let bin = ''; for (let i = 0; i < b.length; i += 0x8000) bin += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(bin); };
+const ghRepoUrl = () => 'https://api.github.com/repos/' + encodeURIComponent(GH.cfg.owner.trim()) + '/' + encodeURIComponent(GH.cfg.repo.trim());
+const ghUrl = (path, withRef) => ghRepoUrl() + '/contents' + (path ? '/' + path.split('/').map(encodeURIComponent).join('/') : '') + (withRef ? '?ref=' + encodeURIComponent(GH.cfg.branch.trim()) : '');
+
+async function ghFetch(url, o = {}, raw) {
+  const h = { Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json' };
+  if (GH.cfg.token && GH.cfg.token.trim()) h.Authorization = 'Bearer ' + GH.cfg.token.trim();
+  if (o.body) h['Content-Type'] = 'application/json';
+  try { return await fetch(url, Object.assign({ cache: 'no-store' }, o, { headers: h })); }
+  catch (e) { throw new Error('Could not reach GitHub — check your internet connection.'); }
+}
+async function ghFail(res) {
+  let msg = ''; try { msg = (await res.json()).message || ''; } catch (e) { }
+  const s = res.status;
+  if (s === 401) return new Error('GitHub rejected the token (invalid or expired). Create a new one and update GH_TOKEN in Netlify, then redeploy.');
+  if (s === 403) return new Error(/rate limit/i.test(msg) ? 'GitHub rate limit reached — wait a few minutes and try again.' : 'GitHub refused the request (403). The token needs “Contents: Read and write” on this repository. ' + msg);
+  if (s === 404) return new Error('Not found on GitHub — check the owner / repository / branch constants at the top of the GitHub section in index.html' + (ghHasToken() ? '.' : ' (a private repository needs a token).'));
+  if (s === 409 || s === 422) return new Error('GitHub says the file changed in the meantime (' + msg + '). Refresh and try again.');
+  return new Error('GitHub error ' + s + (msg ? ': ' + msg : ''));
+}
+/* list the *.json files in the data folder (name, path, sha) */
+async function ghList() {
+  const res = await ghFetch(ghUrl(ghFolder(), true));
+  if (res.status === 404) {                                   // folder missing, or repo/branch wrong?
+    const r2 = await ghFetch(ghRepoUrl());
+    if (!r2.ok) throw await ghFail(r2);
+    return [];
+  }
+  if (!res.ok) throw await ghFail(res);
+  const a = await res.json();
+  return Array.isArray(a) ? a.filter(f => f.type === 'file' && /\.json$/i.test(f.name)).map(f => ({ name: f.name, path: f.path, sha: f.sha })) : [];
+}
+async function ghRead(path) {
+  const res = await ghFetch(ghUrl(path, true), {}, true);
+  if (!res.ok) throw await ghFail(res);
+  return res.text();
+}
+async function ghRefresh(silent) {
+  GH.err = '';
+  try { GH.remote = await ghList(); } catch (e) { GH.err = e.message; if (!GH.remote) GH.remote = []; if (!silent) toast(e.message, true); }
+  if (!cur() || (S.modal && S.modal.kind === 'gh')) { const a = document.activeElement; if (!(a && a.tagName === 'INPUT')) render(); }
+}
+
+/* sync status of a local tournament:  new | dirty | behind | conflict | synced */
+function ghStatus(t) {
+  const st = GH.sync[t.id]; if (!st) return 'new';
+  const e = GH.remote && GH.remote.find(f => f.path === st.path);
+  if (GH.remote && !e && !GH.err) return 'new';                // deleted from GitHub meanwhile
+  const dirty = st.fp !== ghFp(t), behind = !!(e && e.sha !== st.sha);
+  return dirty && behind ? 'conflict' : dirty ? 'dirty' : behind ? 'behind' : 'synced';
+}
+const GH_CHIPS = {
+  new: '<span class="chip">Not on GitHub yet</span>', dirty: '<span class="chip warn">● Changes not uploaded</span>',
+  behind: '<span class="chip info">GitHub has newer data</span>', conflict: '<span class="chip err">⚠ Changed in both places</span>', synced: '<span class="chip ok">✔ In sync with GitHub</span>'
+};
+const ghHasToken = () => /^(github_pat_|ghp_|gho_|ghs_)/.test(String(GH.cfg.token || '').trim());
+
+async function ghRun(label, fn) {
+  if (GH.busy) return;
+  GH.busy = label; render();
+  try { return await fn(); }
+  catch (e) { console.error(e); toast(e.message || String(e), true); }
+  finally { GH.busy = ''; render(); }
+}
+
+/* upload one tournament → returns 'ok' | 'conflict' */
+async function ghPushOne(t, force) {
+  if (!ghHasToken()) throw new Error('Updating is switched off: this site was deployed without a GitHub token (set GH_TOKEN in Netlify and redeploy).');
+  const list = await ghList(); GH.remote = list; GH.err = '';
+  const st = GH.sync[t.id];
+  let path = st && st.path;
+  if (!path) {
+    path = ghJoin(slug(t.name) + '.json');
+    if (list.some(f => f.path === path)) {
+      let rid = null; try { rid = JSON.parse(await ghRead(path)).id; } catch (e) { }
+      if (rid !== t.id) path = ghJoin(slug(t.name) + '-' + t.id + '.json');   // different tournament, same name
+    }
+  }
+  const entry = list.find(f => f.path === path);
+  if (entry && !force && (!st || st.sha !== entry.sha)) return 'conflict';    // somebody else changed it
+  const fp = ghFp(t);
+  const body = { message: (entry ? 'Update ' : 'Add ') + t.name + (GH.cfg.skipBuild ? ' [skip netlify]' : ''), content: ghB64(JSON.stringify(t, null, 1) + '\n'), branch: GH.cfg.branch.trim() };
+  if (entry) body.sha = entry.sha;
+  const res = await ghFetch(ghUrl(path, false), { method: 'PUT', body: JSON.stringify(body) });
+  if (!res.ok) throw await ghFail(res);
+  const j = await res.json(), sha = j.content.sha;
+  GH.sync[t.id] = { path, sha, fp }; ghSaveSync();
+  if (entry) entry.sha = sha; else GH.remote.push({ name: path.split('/').pop(), path, sha });
+  return 'ok';
+}
+/* download one file into the local library (keeps the tournament id so it stays linked) */
+async function ghPullFile(path) {
+  const list = await ghList(); GH.remote = list; GH.err = '';
+  const e = list.find(f => f.path === path); if (!e) throw new Error('That file is no longer on GitHub.');
+  let d; try { d = JSON.parse(await ghRead(path)); } catch (x) { throw new Error(e.name + ' is not valid JSON.'); }
+  if (!d || !Array.isArray(d.teams) || !Array.isArray(d.stages) || !Array.isArray(d.matches)) throw new Error(e.name + ' is not a single Matchday tournament export.');
+  if (!d.id) d.id = uid('tn');
+  const i = S.db.tournaments.findIndex(x => x.id === d.id);
+  if (i >= 0) { S.db.tournaments[i] = d; S.hist = S.hist.filter(h => h.id !== d.id); } else S.db.tournaments.push(d);
+  try { recompute(d); } catch (x) { console.error(x); }
+  GH.sync[d.id] = { path, sha: e.sha, fp: ghFp(d) }; ghSaveSync(); save();
+  return d;
+}
+const ghLinked = path => S.db.tournaments.find(t => GH.sync[t.id] && GH.sync[t.id].path === path);
+const ghPrettyName = f => f.name.replace(/\.json$/i, '');
+
+/* ---------- actions ---------- */
+A.gh = () => { openModal({ kind: 'gh' }); ghRefresh(true); };
+A.ghsave = () => ghRun('Checking connection…', async () => {
+  const res = await ghFetch(ghRepoUrl()); if (!res.ok) throw await ghFail(res);
+  const j = await res.json(); const canPush = !!(j.permissions && j.permissions.push);
+  if (ghHasToken() && !canPush) { GH.status = 'warn'; toast('Connected, but the token can only READ the repo. Give it “Contents: Read and write”.', true); }
+  else if (ghHasToken()) { GH.status = 'ok'; toast('✔ Connected — updates to ' + j.full_name + ' are enabled'); }
+  else toast('Connected read-only: no token was built into this deployment.');
+  GH.remote = await ghList(); GH.err = '';
+});
+A.ghrefresh = () => ghRun('Refreshing…', async () => { GH.remote = await ghList(); GH.err = ''; });
+
+function ghDoPush(t, force) {
+  return ghRun('Uploading “' + t.name + '”…', async () => {
+    const r = await ghPushOne(t, force);
+    if (r === 'conflict') ask('The GitHub copy of “' + t.name + '” was changed after you last synced (maybe from another device). Overwrite it with the version on this device?', () => ghDoPush(t, true), null, { label: 'Overwrite GitHub', danger: true });
+    else toast('✔ “' + t.name + '” updated on GitHub');
+  });
+}
+A.ghpush = el => {
+  const t = (el && el.dataset && el.dataset.id) ? S.db.tournaments.find(x => x.id === el.dataset.id) : cur(); if (!t) return;
+  if (!ghHasToken()) { toast('Updating is switched off on this site (no GitHub token deployed).', true); return; }
+  ghDoPush(t, false);
+};
+A.ghpushforce = el => { const t = S.db.tournaments.find(x => x.id === el.dataset.id); if (t) ask('Overwrite the GitHub copy of “' + t.name + '” with this device’s version?', () => ghDoPush(t, true), null, { label: 'Overwrite GitHub', danger: true }); };
+A.ghpushall = () => {
+  if (!ghHasToken()) { toast('Updating is switched off on this site (no GitHub token deployed).', true); return; }
+  const todo = S.db.tournaments.filter(t => { const s = ghStatus(t); return s === 'new' || s === 'dirty'; });
+  if (!todo.length) { toast('Nothing to upload — everything is in sync.'); return; }
+  ghRun('Uploading ' + todo.length + ' tournament' + (todo.length > 1 ? 's' : '') + '…', async () => {
+    let ok = 0, conf = [];
+    for (const t of todo) { const r = await ghPushOne(t, false); if (r === 'ok') ok++; else conf.push(t.name); }
+    toast('✔ Uploaded ' + ok + (conf.length ? ' · skipped (changed on GitHub): ' + conf.join(', ') : ''), !!conf.length);
+  });
+};
+function ghDoPull(path, openIt) {
+  return ghRun('Downloading…', async () => {
+    const d = await ghPullFile(path);
+    if (openIt) { S.db.activeId = d.id; S.tab = 'overview'; save(); window.scrollTo(0, 0); S.modal = null; }
+    toast('✔ Downloaded “' + d.name + '” from GitHub');
+  });
+}
+function ghPullGuard(path, openIt) {
+  const loc = ghLinked(path);
+  if (loc && ghStatus(loc) !== 'synced' && ghStatus(loc) !== 'behind')
+    ask('“' + loc.name + '” has changes on this device that are not on GitHub. Downloading will replace them with the GitHub version.', () => ghDoPull(path, openIt), null, { label: 'Replace with GitHub version', danger: true });
+  else ghDoPull(path, openIt);
+}
+A.ghpull = el => ghPullGuard(el.dataset.path, false);
+A.ghopen = el => {
+  const path = el.dataset.path, loc = ghLinked(path), e = GH.remote && GH.remote.find(f => f.path === path);
+  if (loc && e && GH.sync[loc.id].sha === e.sha) { S.db.activeId = loc.id; S.tab = 'overview'; S.modal = null; save(); render(); window.scrollTo(0, 0); }
+  else ghPullGuard(path, true);
+};
+A.ghpullcur = () => { const t = cur(), st = t && GH.sync[t.id]; if (!st) { toast('This tournament is not on GitHub yet — press Update first.', true); return; } ghPullGuard(st.path, false); };
+A.ghdelete = el => {
+  if (!ghHasToken()) { toast('Updating is switched off on this site (no GitHub token deployed).', true); return; }
+  const path = el.dataset.path, name = path.split('/').pop();
+  ask('Delete “' + name + '” from GitHub? Copies already downloaded on devices stay, but the shared file is gone.', () => ghRun('Deleting…', async () => {
+    const list = await ghList(); const e = list.find(f => f.path === path); if (!e) throw new Error('Already gone.');
+    const res = await ghFetch(ghUrl(path, false), { method: 'DELETE', body: JSON.stringify({ message: 'Delete ' + name + (GH.cfg.skipBuild ? ' [skip netlify]' : ''), sha: e.sha, branch: GH.cfg.branch.trim() }) });
+    if (!res.ok) throw await ghFail(res);
+    Object.keys(GH.sync).forEach(id => { if (GH.sync[id].path === path) delete GH.sync[id]; }); ghSaveSync();
+    GH.remote = await ghList(); toast('Deleted ' + name + ' from GitHub');
+  }), null, { label: 'Delete from GitHub', danger: true });
+};
+
+/* ---------- views ---------- */
+function ghHomeCard() {
+  let h = `<div class="card"><div class="card-h"><div style="flex:1"><h3 style="margin:0">☁ Published on GitHub</h3>`;
+  if (GH.err) h += `<div class="muted small">${esc(GH.err)}</div>`;
+  else if (GH.remote === null) h += `<div class="muted small">Checking GitHub…</div>`;
+  else if (!GH.remote.length) h += `<div class="muted small">No tournament files in <b>${esc(ghFolder() || '/')}</b> yet. Open a tournament and press <b>⬆ Update</b> to publish it.</div>`;
+  h += `</div><button class="btn sm" data-act="gh">Manage sync</button></div>`;
+  if (GH.remote && GH.remote.length) h += `<div class="grid g3">` + GH.remote.map(f => {
+    const loc = ghLinked(f.path);
+    return `<div class="mm-sec" style="margin:0"><b>${esc(ghPrettyName(f))}</b><div class="row mt">${loc ? GH_CHIPS[ghStatus(loc)] : '<span class="chip">Not on this device</span>'}<span style="flex:1"></span><button class="btn primary sm" data-act="ghopen" data-path="${esc(f.path)}">Open</button></div></div>`;
+  }).join('') + `</div>`;
+  return h + `</div>`;
+}
+function ghBody(m) {
+  const c = GH.cfg;
+  let h = GH.busy ? `<div class="hint mb">⏳ ${esc(GH.busy)}</div>` : '';
+  h += `<div class="mm-sec"><div class="row"><b style="flex:1">Shared data: ${esc(c.owner + '/' + c.repo)} · ${esc(c.branch)} · /${esc(ghFolder())}</b>${ghHasToken() ? (GH.status === 'warn' ? '<span class="chip err">token is read-only</span>' : '<span class="chip ok">updates enabled</span>') : '<span class="chip warn">read-only site</span>'}<button class="btn sm" data-act="ghsave">Test connection</button></div></div>`;
+  if (GH.err) h += `<div class="mm-sec"><b style="color:var(--danger)">GitHub error</b><div class="muted small">${esc(GH.err)}</div></div>`;
+  const L = S.db.tournaments;
+  h += `<div class="row mb"><b style="flex:1">On this device</b><button class="btn sm" data-act="ghrefresh">↻ Refresh</button><button class="btn primary sm" data-act="ghpushall">⬆ Upload all changes</button></div>`;
+  h += L.length ? L.map(t => {
+    const s = ghStatus(t), st = GH.sync[t.id];
+    let b = '';
+    if (s === 'new' || s === 'dirty') b = `<button class="btn primary sm" data-act="ghpush" data-id="${t.id}">⬆ ${s === 'new' ? 'Upload' : 'Update'}</button>`;
+    if (s === 'behind') b = `<button class="btn primary sm" data-act="ghpull" data-path="${esc(st.path)}">⬇ Download latest</button>`;
+    if (s === 'conflict') b = `<button class="btn sm" data-act="ghpull" data-path="${esc(st.path)}">⬇ Use GitHub’s</button><button class="btn danger sm" data-act="ghpushforce" data-id="${t.id}">⬆ Overwrite GitHub</button>`;
+    return `<div class="mm-sec"><div class="row"><div style="flex:1;min-width:180px"><b>${esc(t.name)}</b> <span class="muted small">${esc(t.season || '')}</span>${st ? `<div class="muted small">${esc(st.path)}</div>` : ''}</div>${GH_CHIPS[s]}${b}</div></div>`;
+  }).join('') : '<div class="muted small mb">No tournaments on this device.</div>';
+  const only = (GH.remote || []).filter(f => !ghLinked(f.path));
+  h += `<div class="row mb mt"><b style="flex:1">On GitHub, not on this device</b></div>`;
+  h += only.length ? only.map(f => `<div class="mm-sec"><div class="row"><div style="flex:1;min-width:180px"><b>${esc(ghPrettyName(f))}</b><div class="muted small">${esc(f.path)}</div></div><button class="btn primary sm" data-act="ghopen" data-path="${esc(f.path)}">Open</button><button class="btn sm" data-act="ghpull" data-path="${esc(f.path)}">⬇ Download</button>${ghHasToken() ? `<button class="btn danger sm" data-act="ghdelete" data-path="${esc(f.path)}">Delete</button>` : ''}</div></div>`).join('')
+    : `<div class="muted small mb">${GH.remote === null ? 'Loading…' : 'Everything on GitHub is already on this device.'}</div>`;
+  const linked = (GH.remote || []).filter(f => ghLinked(f.path));
+  if (ghHasToken() && linked.length) h += `<div class="hint mt">To remove a tournament file from GitHub: ${linked.map(f => `<a href="#" data-act="ghdelete" data-path="${esc(f.path)}">${esc(ghPrettyName(f))}</a>`).join(' · ')}</div>`;
+  return h;
+}
+function ghDataCard(t) {
+  const s = ghStatus(t), st = GH.sync[t.id];
+  return `<div class="card"><h2 class="mb">☁ GitHub sync</h2><div class="row mb">${GH_CHIPS[s]}</div>
+    <div class="row"><button class="btn primary" data-act="ghpush">⬆ Update on GitHub</button><button class="btn" data-act="ghpullcur" ${st ? '' : 'disabled'}>⬇ Download latest from GitHub</button><button class="btn" data-act="gh">Manage all tournaments</button></div>
+    <div class="hint mt">${st ? 'File: <b>' + esc(st.path) + '</b> in ' + esc(GH.cfg.owner + '/' + GH.cfg.repo) + ' (' + esc(GH.cfg.branch) + ').' : 'Not uploaded yet — “Update” creates a new JSON file for this tournament in the <b>' + esc(ghFolder() || '/') + '</b> folder.'}</div></div>`;
+}
+
 /* boot */
 load();
 $('file').addEventListener('change', ev => { const f = ev.target.files[0]; if (!f) return; const r = new FileReader(); r.onload = () => importData(String(r.result)); r.readAsText(f); ev.target.value = ''; });
 render();
+ghRefresh(true);
 
 </script>
 </body>

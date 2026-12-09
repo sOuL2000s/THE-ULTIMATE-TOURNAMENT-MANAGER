@@ -1,0 +1,3140 @@
+{
+ "id": "tns5jmz09yp5",
+ "name": "Efootball Champions League",
+ "season": "2026",
+ "organizer": "",
+ "preset": "ucl32",
+ "createdAt": 1795448907803,
+ "updatedAt": 1796751391015,
+ "targetTeams": 32,
+ "teams": [
+  {
+   "id": "tmjxcq03zpey",
+   "name": "Manchester City",
+   "short": "MCI",
+   "color": "#3042a6",
+   "pot": 1,
+   "players": [
+    "haaland"
+   ]
+  },
+  {
+   "id": "tm9cickczpez",
+   "name": "FC Porto",
+   "short": "FPO",
+   "color": "#a6a430",
+   "pot": 1,
+   "players": [
+    "aghehowa",
+    "gimenez"
+   ]
+  },
+  {
+   "id": "tmwz4d72zpey",
+   "name": "Liverpool FC",
+   "short": "LFC",
+   "color": "#a6304a",
+   "pot": 1,
+   "players": []
+  },
+  {
+   "id": "tmt6j4t8zpex",
+   "name": "Real Madrid",
+   "short": "RMA",
+   "color": "#30a69c",
+   "pot": 1,
+   "players": [
+    "bellingham",
+    "belligham",
+    "mbappe",
+    "camavinga",
+    "vinicius"
+   ]
+  },
+  {
+   "id": "tmnrip3azpez",
+   "name": "Atalanta BC",
+   "short": "ABC",
+   "color": "#7130a6",
+   "pot": 1,
+   "players": [
+    "scamacca",
+    "krstovic"
+   ]
+  },
+  {
+   "id": "tmcvlj3gzpf0",
+   "name": "LOSC Lille",
+   "short": "LLI",
+   "color": "#30a656",
+   "pot": 1,
+   "players": [
+    "haraldsson",
+    "giroud",
+    "ayase",
+    "alexandro"
+   ]
+  },
+  {
+   "id": "tmqhi2o9zpez",
+   "name": "PSV Eindhoven",
+   "short": "PEI",
+   "color": "#4230a6",
+   "pot": 1,
+   "players": [
+    "kodai",
+    "pepi"
+   ]
+  },
+  {
+   "id": "tmx6s68zzpez",
+   "name": "Chelsea FC",
+   "short": "CFC",
+   "color": "#309aa6",
+   "pot": 1,
+   "players": [
+    "welbeck"
+   ]
+  },
+  {
+   "id": "tmksk6wnzpey",
+   "name": "FC Barcelona",
+   "short": "FBA",
+   "color": "#9e30a6",
+   "pot": 2,
+   "players": [
+    "garcia",
+    "gordon",
+    "de jong",
+    "cubarsi"
+   ]
+  },
+  {
+   "id": "tmscbycozpez",
+   "name": "Real Betis Balompié",
+   "short": "RBB",
+   "color": "#a68730",
+   "pot": 2,
+   "players": []
+  },
+  {
+   "id": "tmljkpwizpf0",
+   "name": "SC Freiburg",
+   "short": "SFR",
+   "color": "#6fa630",
+   "pot": 2,
+   "players": [
+    "out of syllabus"
+   ]
+  },
+  {
+   "id": "tmfiukdnzpez",
+   "name": "Sporting CP",
+   "short": "SCP",
+   "color": "#a63081",
+   "pot": 2,
+   "players": [
+    "suarez"
+   ]
+  },
+  {
+   "id": "tmhk36cuzpez",
+   "name": "Tottenham Hotspur",
+   "short": "THO",
+   "color": "#a63090",
+   "pot": 2,
+   "players": [
+    "marmoush",
+    "solanke"
+   ]
+  },
+  {
+   "id": "tmpcoebvzpf0",
+   "name": "Juventus FC",
+   "short": "JFC",
+   "color": "#3081a6",
+   "pot": 2,
+   "players": [
+    "woltemade",
+    "kolo muani"
+   ]
+  },
+  {
+   "id": "tm0o481nzpex",
+   "name": "Inter Milan",
+   "short": "IMI",
+   "color": "#30a671",
+   "pot": 2,
+   "players": []
+  },
+  {
+   "id": "tmf52jqmzpey",
+   "name": "Aston Villa",
+   "short": "AVI",
+   "color": "#30a68c",
+   "pot": 2,
+   "players": [
+    "pau torres",
+    "manzambi",
+    "abraham"
+   ]
+  },
+  {
+   "id": "tmcsl95czpf0",
+   "name": "SSC Napoli",
+   "short": "SNA",
+   "color": "#a63077",
+   "pot": 3,
+   "players": [
+    "hojlund",
+    "lucca",
+    "politano",
+    "lang"
+   ]
+  },
+  {
+   "id": "tmd2rfwrzpez",
+   "name": "SL Benfica",
+   "short": "SBE",
+   "color": "#5930a6",
+   "pot": 3,
+   "players": [
+    "pavlidis"
+   ]
+  },
+  {
+   "id": "tm4px8j3zpf0",
+   "name": "AC Milan",
+   "short": "AMI",
+   "color": "#42a630",
+   "pot": 3,
+   "players": [
+    "ramos",
+    "rabiot",
+    "modric",
+    "camarda"
+   ]
+  },
+  {
+   "id": "tma4o0rqzpez",
+   "name": "ACF Fiorentina",
+   "short": "AFI",
+   "color": "#3079a6",
+   "pot": 3,
+   "players": [
+    "beto",
+    "goncalves"
+   ]
+  },
+  {
+   "id": "tmufqv2jzpez",
+   "name": "Manchester United",
+   "short": "MUN",
+   "color": "#3081a6",
+   "pot": 3,
+   "players": [
+    "mbeumo",
+    "cunha",
+    "tielemans",
+    "ugarte"
+   ]
+  },
+  {
+   "id": "tmeanhpazpez",
+   "name": "Atlético de Madrid",
+   "short": "ADM",
+   "color": "#a63075",
+   "pot": 3,
+   "players": [
+    "alvarez",
+    "simeone"
+   ]
+  },
+  {
+   "id": "tmy4vulazpex",
+   "name": "Paris Saint-Germain",
+   "short": "PSA",
+   "color": "#a63077",
+   "pot": 3,
+   "players": [
+    "dembele",
+    "neves"
+   ]
+  },
+  {
+   "id": "tm9lq5rmzpew",
+   "name": "Como",
+   "short": "COM",
+   "color": "#30a67b",
+   "pot": 3,
+   "players": [
+    "nico paz",
+    "ramon"
+   ]
+  },
+  {
+   "id": "tmq0k0xbzpf0",
+   "name": "Shakhtar Donetsk",
+   "short": "SDO",
+   "color": "#54a630",
+   "pot": 4,
+   "players": [
+    "out of syllabus"
+   ]
+  },
+  {
+   "id": "tmxy2zqszpez",
+   "name": "AS Roma",
+   "short": "ARO",
+   "color": "#90a630",
+   "pot": 4,
+   "players": [
+    "pellegrini",
+    "malen",
+    "dybala",
+    "wesley"
+   ]
+  },
+  {
+   "id": "tmee1sryzpez",
+   "name": "Club Brugge KV",
+   "short": "CBK",
+   "color": "#a6309c",
+   "pot": 4,
+   "players": []
+  },
+  {
+   "id": "tm609q2hzpex",
+   "name": "Arsenal FC",
+   "short": "AFC",
+   "color": "#a66d30",
+   "pot": 4,
+   "players": [
+    "havertz",
+    "gyokeres"
+   ]
+  },
+  {
+   "id": "tmjtcusdzpez",
+   "name": "Fenerbahce",
+   "short": "FEN",
+   "color": "#a66d30",
+   "pot": 4,
+   "players": [
+    "greenwood",
+    "muriqi",
+    "lukaku"
+   ]
+  },
+  {
+   "id": "tmcytaopzpey",
+   "name": "Bayer 04 Leverkusen",
+   "short": "B0L",
+   "color": "#3aa630",
+   "pot": 4,
+   "players": [
+    "schick",
+    "boniface",
+    "tillman"
+   ]
+  },
+  {
+   "id": "tmz258bozpf0",
+   "name": "Olympiacos Piraeus",
+   "short": "OPI",
+   "color": "#30a665",
+   "pot": 4,
+   "players": [
+    "out of syllabus"
+   ]
+  },
+  {
+   "id": "tm05tnclzpey",
+   "name": "Borussia Dortmund",
+   "short": "BDO",
+   "color": "#a6a430",
+   "pot": 4,
+   "players": [
+    "bomshalli"
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "stzh0r3zx7ob",
+   "name": "Group Stage",
+   "type": "groups",
+   "sources": [],
+   "startDate": "",
+   "intervalDays": 14,
+   "kickoff": "20:00",
+   "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+   },
+   "drawPens": false,
+   "penPoints": {
+    "win": 2,
+    "loss": 1
+   },
+   "tiebreakers": [
+    "gd",
+    "gf",
+    "h2hPts",
+    "h2hGd",
+    "h2hGf",
+    "fairPlay",
+    "lots"
+   ],
+   "zones": [
+    {
+     "from": 1,
+     "to": 2,
+     "label": "Round of 16",
+     "color": "#22c55e"
+    },
+    {
+     "from": 3,
+     "to": 3,
+     "label": "Europa League",
+     "color": "#f59e0b"
+    }
+   ],
+   "legs": 2,
+   "shuffle": true,
+   "numGroups": 8,
+   "groupSeeding": "pots",
+   "matchesPerTeam": 8,
+   "numPots": 4,
+   "pairing": "seeded",
+   "koLegs": 1,
+   "finalLegs": 1,
+   "rounds": 0,
+   "awayGoals": false,
+   "extraTime": true,
+   "penalties": true,
+   "thirdPlace": false,
+   "higherSeedSecondLeg": true,
+   "neutral": false,
+   "roundNames": "",
+   "manualSlots": null,
+   "auto": true,
+   "randSeed": 154679649,
+   "generated": true,
+   "entrantIds": [
+    "tmjxcq03zpey",
+    "tm9cickczpez",
+    "tmwz4d72zpey",
+    "tmt6j4t8zpex",
+    "tmnrip3azpez",
+    "tmcvlj3gzpf0",
+    "tmqhi2o9zpez",
+    "tmx6s68zzpez",
+    "tmksk6wnzpey",
+    "tmscbycozpez",
+    "tmljkpwizpf0",
+    "tmfiukdnzpez",
+    "tmhk36cuzpez",
+    "tmpcoebvzpf0",
+    "tm0o481nzpex",
+    "tmf52jqmzpey",
+    "tmcsl95czpf0",
+    "tmd2rfwrzpez",
+    "tm4px8j3zpf0",
+    "tma4o0rqzpez",
+    "tmufqv2jzpez",
+    "tmeanhpazpez",
+    "tmy4vulazpex",
+    "tm9lq5rmzpew",
+    "tmq0k0xbzpf0",
+    "tmxy2zqszpez",
+    "tmee1sryzpez",
+    "tm609q2hzpex",
+    "tmjtcusdzpez",
+    "tmcytaopzpey",
+    "tmz258bozpf0",
+    "tm05tnclzpey"
+   ],
+   "groups": [
+    {
+     "name": "Group A",
+     "teamIds": [
+      "tmjxcq03zpey",
+      "tmfiukdnzpez",
+      "tm4px8j3zpf0",
+      "tm05tnclzpey"
+     ]
+    },
+    {
+     "name": "Group B",
+     "teamIds": [
+      "tmwz4d72zpey",
+      "tmpcoebvzpf0",
+      "tm9lq5rmzpew",
+      "tmq0k0xbzpf0"
+     ]
+    },
+    {
+     "name": "Group C",
+     "teamIds": [
+      "tmx6s68zzpez",
+      "tmljkpwizpf0",
+      "tmy4vulazpex",
+      "tmee1sryzpez"
+     ]
+    },
+    {
+     "name": "Group D",
+     "teamIds": [
+      "tmqhi2o9zpez",
+      "tmscbycozpez",
+      "tmufqv2jzpez",
+      "tmjtcusdzpez"
+     ]
+    },
+    {
+     "name": "Group E",
+     "teamIds": [
+      "tm9cickczpez",
+      "tm0o481nzpex",
+      "tma4o0rqzpez",
+      "tmz258bozpf0"
+     ]
+    },
+    {
+     "name": "Group F",
+     "teamIds": [
+      "tmt6j4t8zpex",
+      "tmksk6wnzpey",
+      "tmd2rfwrzpez",
+      "tmcytaopzpey"
+     ]
+    },
+    {
+     "name": "Group G",
+     "teamIds": [
+      "tmcvlj3gzpf0",
+      "tmf52jqmzpey",
+      "tmcsl95czpf0",
+      "tm609q2hzpex"
+     ]
+    },
+    {
+     "name": "Group H",
+     "teamIds": [
+      "tmnrip3azpez",
+      "tmhk36cuzpez",
+      "tmeanhpazpez",
+      "tmxy2zqszpez"
+     ]
+    }
+   ],
+   "ties": [],
+   "forceComplete": false,
+   "pointAdj": {},
+   "genNote": ""
+  },
+  {
+   "id": "stgtepsnx7ob",
+   "name": "Knockout Phase",
+   "type": "knockout",
+   "sources": [
+    {
+     "stage": "stzh0r3zx7ob",
+     "kind": "groupPos",
+     "perGroup": 2
+    }
+   ],
+   "startDate": "",
+   "intervalDays": 14,
+   "kickoff": "20:00",
+   "points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+   },
+   "drawPens": false,
+   "penPoints": {
+    "win": 2,
+    "loss": 1
+   },
+   "tiebreakers": [
+    "gd",
+    "gf",
+    "h2hPts",
+    "h2hGd",
+    "h2hGf",
+    "fairPlay",
+    "lots"
+   ],
+   "zones": [],
+   "legs": 1,
+   "shuffle": true,
+   "numGroups": 4,
+   "groupSeeding": "pots",
+   "matchesPerTeam": 8,
+   "numPots": 4,
+   "pairing": "cross-group",
+   "koLegs": 2,
+   "finalLegs": 1,
+   "rounds": 0,
+   "awayGoals": false,
+   "extraTime": true,
+   "penalties": true,
+   "thirdPlace": false,
+   "higherSeedSecondLeg": true,
+   "neutral": false,
+   "roundNames": "",
+   "manualSlots": null,
+   "auto": true,
+   "randSeed": 293404141,
+   "generated": false,
+   "entrantIds": [],
+   "groups": [],
+   "ties": [],
+   "forceComplete": false,
+   "pointAdj": {},
+   "genNote": ""
+  }
+ ],
+ "matches": [
+  {
+   "id": "mt7xzby0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm05tnclzpey",
+   "away": "tm4px8j3zpf0",
+   "hg": 0,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "rabiot",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "og",
+     "team": "tm05tnclzpey",
+     "player": "bomshalli",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mfkjxnk0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmjxcq03zpey",
+   "away": "tmfiukdnzpez",
+   "hg": 2,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmjxcq03zpey",
+     "player": "haaland",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmjxcq03zpey",
+     "player": "haaland",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmfiukdnzpez",
+     "player": "suarez",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmfiukdnzpez",
+     "player": "suarez",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m8r6lr90mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmfiukdnzpez",
+   "away": "tm05tnclzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mewzhhz0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm4px8j3zpf0",
+   "away": "tmjxcq03zpey",
+   "hg": 5,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "ramos",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "modric",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "camarda",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "camarda",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm4px8j3zpf0",
+     "player": "ramos",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mdlzi4m0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm05tnclzpey",
+   "away": "tmjxcq03zpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mw0qzt30mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm4px8j3zpf0",
+   "away": "tmfiukdnzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m0iwkjn0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm4px8j3zpf0",
+   "away": "tm05tnclzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m54g3310mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmfiukdnzpez",
+   "away": "tmjxcq03zpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mt9c5950mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm05tnclzpey",
+   "away": "tmfiukdnzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "msxpjvs0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmjxcq03zpey",
+   "away": "tm4px8j3zpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mt4tm6a0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmjxcq03zpey",
+   "away": "tm05tnclzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6mbvnf0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group A",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmfiukdnzpez",
+   "away": "tm4px8j3zpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mpmzg750mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm9lq5rmzpew",
+   "away": "tmwz4d72zpey",
+   "hg": 0,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m5014qe0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmq0k0xbzpf0",
+   "away": "tmpcoebvzpf0",
+   "hg": 0,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "og",
+     "team": "tmq0k0xbzpf0",
+     "player": "out of syllabus",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mnrnh910mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmpcoebvzpf0",
+   "away": "tm9lq5rmzpew",
+   "hg": 2,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmpcoebvzpf0",
+     "player": "woltemade",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmpcoebvzpf0",
+     "player": "kolo muani",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm9lq5rmzpew",
+     "player": "nico paz",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm9lq5rmzpew",
+     "player": "ramon",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m4htepk0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmwz4d72zpey",
+   "away": "tmq0k0xbzpf0",
+   "hg": 1,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "muvqmuc0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm9lq5rmzpew",
+   "away": "tmq0k0xbzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mmgs4zl0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmwz4d72zpey",
+   "away": "tmpcoebvzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mv5h3di0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmwz4d72zpey",
+   "away": "tm9lq5rmzpew",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mu9ocbt0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmpcoebvzpf0",
+   "away": "tmq0k0xbzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6y00id0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm9lq5rmzpew",
+   "away": "tmpcoebvzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m16dq6g0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmq0k0xbzpf0",
+   "away": "tmwz4d72zpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "me1u2ni0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmq0k0xbzpf0",
+   "away": "tm9lq5rmzpew",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mphczz80mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group B",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmpcoebvzpf0",
+   "away": "tmwz4d72zpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6jbe500mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmee1sryzpez",
+   "away": "tmx6s68zzpez",
+   "hg": 0,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m7i1n120mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmy4vulazpex",
+   "away": "tmljkpwizpf0",
+   "hg": 1,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "og",
+     "team": "tmljkpwizpf0",
+     "player": "out of syllabus",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m7as8mi0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmljkpwizpf0",
+   "away": "tmee1sryzpez",
+   "hg": 0,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mjthab90mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmx6s68zzpez",
+   "away": "tmy4vulazpex",
+   "hg": 2,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmx6s68zzpez",
+     "player": "welbeck",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmx6s68zzpez",
+     "player": "welbeck",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmy4vulazpex",
+     "player": "dembele",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmy4vulazpex",
+     "player": "neves",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mrfnskc0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmee1sryzpez",
+   "away": "tmy4vulazpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m870x300mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmx6s68zzpez",
+   "away": "tmljkpwizpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mm8fwuy0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmx6s68zzpez",
+   "away": "tmee1sryzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mgqlsb90mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmljkpwizpf0",
+   "away": "tmy4vulazpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "moq0qvn0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmee1sryzpez",
+   "away": "tmljkpwizpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m9u2dv90mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmy4vulazpex",
+   "away": "tmx6s68zzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m5xgyv00mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmy4vulazpex",
+   "away": "tmee1sryzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m8db6f10mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group C",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmljkpwizpf0",
+   "away": "tmx6s68zzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mxzseg10mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmjtcusdzpez",
+   "away": "tmqhi2o9zpez",
+   "hg": 1,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmjtcusdzpez",
+     "player": "greenwood",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mnpwdb80mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmufqv2jzpez",
+   "away": "tmscbycozpez",
+   "hg": 4,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "mbeumo",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "mbeumo",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "cunha",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "cunha",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mpz28g40mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmscbycozpez",
+   "away": "tmjtcusdzpez",
+   "hg": 0,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmjtcusdzpez",
+     "player": "muriqi",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmjtcusdzpez",
+     "player": "lukaku",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mjbl5us0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmqhi2o9zpez",
+   "away": "tmufqv2jzpez",
+   "hg": 2,
+   "ag": 5,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "mbeumo",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "tielemans",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "mbeumo",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmqhi2o9zpez",
+     "player": "kodai",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmqhi2o9zpez",
+     "player": "pepi",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "tielemans",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmufqv2jzpez",
+     "player": "ugarte",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "moi9rtp0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmjtcusdzpez",
+   "away": "tmufqv2jzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mmq07740mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmqhi2o9zpez",
+   "away": "tmscbycozpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m18sn9x0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmqhi2o9zpez",
+   "away": "tmjtcusdzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mxeczrj0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmscbycozpez",
+   "away": "tmufqv2jzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mvi323y0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmjtcusdzpez",
+   "away": "tmscbycozpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m9qb2580mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmufqv2jzpez",
+   "away": "tmqhi2o9zpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mfxg2540mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmufqv2jzpez",
+   "away": "tmjtcusdzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mlb3s2q0mgv",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group D",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmscbycozpez",
+   "away": "tmqhi2o9zpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mvr3to70mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmz258bozpf0",
+   "away": "tm0o481nzpex",
+   "hg": 0,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "og",
+     "team": "tmz258bozpf0",
+     "player": "out of syllabus",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m60oowg0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm9cickczpez",
+   "away": "tma4o0rqzpez",
+   "hg": 3,
+   "ag": 4,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tma4o0rqzpez",
+     "player": "beto",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm9cickczpez",
+     "player": "aghehowa",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tma4o0rqzpez",
+     "player": "goncalves",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tma4o0rqzpez",
+     "player": "beto",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm9cickczpez",
+     "player": "aghehowa",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm9cickczpez",
+     "player": "gimenez",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tma4o0rqzpez",
+     "player": "beto",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mxe5xge0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tma4o0rqzpez",
+   "away": "tmz258bozpf0",
+   "hg": 1,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m3orhmp0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm0o481nzpex",
+   "away": "tm9cickczpez",
+   "hg": 0,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tm9cickczpez",
+     "player": "gimenez",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m5dq55y0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmz258bozpf0",
+   "away": "tm9cickczpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6tj9sc0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm0o481nzpex",
+   "away": "tma4o0rqzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m7ncrbm0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm0o481nzpex",
+   "away": "tmz258bozpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mompv840mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tma4o0rqzpez",
+   "away": "tm9cickczpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m2r0s0g0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmz258bozpf0",
+   "away": "tma4o0rqzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m25z4480mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm9cickczpez",
+   "away": "tm0o481nzpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mmzjz250mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm9cickczpez",
+   "away": "tmz258bozpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mw0t3sw0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group E",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tma4o0rqzpez",
+   "away": "tm0o481nzpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m9cqgd20mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmt6j4t8zpex",
+   "away": "tmd2rfwrzpez",
+   "hg": 5,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "bellingham",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmd2rfwrzpez",
+     "player": "pavlidis",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "belligham",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "camavinga",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mtmrilw0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmksk6wnzpey",
+   "away": "tmcytaopzpey",
+   "hg": 1,
+   "ag": 5,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "schick",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "boniface",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "tillman",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "garcia",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "boniface",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "boniface",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mu7bzym0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmcytaopzpey",
+   "away": "tmt6j4t8zpex",
+   "hg": 2,
+   "ag": 5,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "vinicius",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "boniface",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "tillman",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mgm2sq70mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmd2rfwrzpez",
+   "away": "tmksk6wnzpey",
+   "hg": 0,
+   "ag": 4,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "de jong",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "cubarsi",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mr9pwxy0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmt6j4t8zpex",
+   "away": "tmksk6wnzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "msvat7w0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmd2rfwrzpez",
+   "away": "tmcytaopzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mwvh7cd0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmd2rfwrzpez",
+   "away": "tmt6j4t8zpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mbzg8a50mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmcytaopzpey",
+   "away": "tmksk6wnzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "ms1e8al0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmt6j4t8zpex",
+   "away": "tmcytaopzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mslmc6e0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmksk6wnzpey",
+   "away": "tmd2rfwrzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m85cynt0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmksk6wnzpey",
+   "away": "tmt6j4t8zpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6h265j0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group F",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmcytaopzpey",
+   "away": "tmd2rfwrzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m389tbv0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmf52jqmzpey",
+   "away": "tmcsl95czpf0",
+   "hg": 0,
+   "ag": 3,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "hojlund",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "lucca",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "og",
+     "team": "tmf52jqmzpey",
+     "player": "pau torres",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mb9l8p80mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmcvlj3gzpf0",
+   "away": "tm609q2hzpex",
+   "hg": 1,
+   "ag": 0,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "haraldsson",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "micgzvw0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tm609q2hzpex",
+   "away": "tmf52jqmzpey",
+   "hg": 2,
+   "ag": 4,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tm609q2hzpex",
+     "player": "havertz",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmf52jqmzpey",
+     "player": "manzambi",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmf52jqmzpey",
+     "player": "manzambi",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm609q2hzpex",
+     "player": "gyokeres",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmf52jqmzpey",
+     "player": "manzambi",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmf52jqmzpey",
+     "player": "abraham",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m057wdx0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmcsl95czpf0",
+   "away": "tmcvlj3gzpf0",
+   "hg": 4,
+   "ag": 3,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "giroud",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "ayase",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "alexandro",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "politano",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "lang",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "hojlund",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "hojlund",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m7lpzk60mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmf52jqmzpey",
+   "away": "tmcvlj3gzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mzab6zw0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmcsl95czpf0",
+   "away": "tm609q2hzpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mj67m240mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmcsl95czpf0",
+   "away": "tmf52jqmzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mqzrwj50mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm609q2hzpex",
+   "away": "tmcvlj3gzpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mx26fvj0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmf52jqmzpey",
+   "away": "tm609q2hzpex",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mze4s8r0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmcvlj3gzpf0",
+   "away": "tmcsl95czpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m8m1jsx0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmcvlj3gzpf0",
+   "away": "tmf52jqmzpey",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m6az7iu0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group G",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tm609q2hzpex",
+   "away": "tmcsl95czpf0",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m12apk50mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmxy2zqszpez",
+   "away": "tmeanhpazpez",
+   "hg": 0,
+   "ag": 1,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmeanhpazpez",
+     "player": "alvarez",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m2mvdna0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 0,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmnrip3azpez",
+   "away": "tmhk36cuzpez",
+   "hg": 2,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "marmoush",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmnrip3azpez",
+     "player": "scamacca",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "marmoush",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmnrip3azpez",
+     "player": "krstovic",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mzm9nt80mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmhk36cuzpez",
+   "away": "tmxy2zqszpez",
+   "hg": 2,
+   "ag": 4,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "pellegrini",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "malen",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "solanke",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "dybala",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "wesley",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "marmoush",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "m2pwk1a0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 1,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmeanhpazpez",
+   "away": "tmnrip3azpez",
+   "hg": 1,
+   "ag": 2,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmeanhpazpez",
+     "player": "simeone",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmnrip3azpez",
+     "player": "scamacca",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmnrip3azpez",
+     "player": "scamacca",
+     "assist": "",
+     "minute": null
+    }
+   ]
+  },
+  {
+   "id": "mhzwc4t0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmxy2zqszpez",
+   "away": "tmnrip3azpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mry2ipe0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 2,
+   "tieId": null,
+   "leg": 1,
+   "home": "tmeanhpazpez",
+   "away": "tmhk36cuzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mx28als0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmeanhpazpez",
+   "away": "tmxy2zqszpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mlyfsdn0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 3,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmhk36cuzpez",
+   "away": "tmnrip3azpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mvpaiu20mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmxy2zqszpez",
+   "away": "tmhk36cuzpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "m5ttpof0mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 4,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmnrip3azpez",
+   "away": "tmeanhpazpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "mnmqil50mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmnrip3azpez",
+   "away": "tmxy2zqszpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  },
+  {
+   "id": "myu91f30mgw",
+   "stageId": "stzh0r3zx7ob",
+   "group": "Group H",
+   "round": 5,
+   "tieId": null,
+   "leg": 2,
+   "home": "tmhk36cuzpez",
+   "away": "tmeanhpazpez",
+   "hg": null,
+   "ag": null,
+   "aet": false,
+   "pen": null,
+   "date": "",
+   "time": "20:00",
+   "venue": "",
+   "notes": "",
+   "events": []
+  }
+ ],
+ "notes": ""
+}

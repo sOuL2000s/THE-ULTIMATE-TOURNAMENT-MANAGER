@@ -284,3 +284,20 @@ node build.js
 The engine has no DOM dependency, so it can be unit-tested in Node by loading `engine.js` and `presets.js` into a script context.
 
 To add a preset, append an entry to `PRESETS` in `presets.js`: give it an id, category, icon, name, default team count, a `strict` flag (whether the team count is enforced) and a `build()` function returning an array of stages built with `newStage(type, options)`. Wire qualification with `sources: [{ stage: previousStage.id, kind: 'groupPos', perGroup: 2 }]`. Supported kinds are `rank`, `groupPos`, `bestOfPos`, `koWinners`, `koLosers` and `all`.
+
+---
+
+## GitHub sync (no back-end)
+
+Tournaments are saved to, and loaded from, JSON files in this repository's `data/` folder — one file per tournament — straight from the website.
+
+- **Everyone** who opens the site sees the same published tournaments (home page → *Published on GitHub* → **Open**) and can press **⬆ Update** to save changes back to GitHub. New tournaments get their own file (`data/<name>.json`).
+- **☁ GitHub** opens the manager: upload / download / delete files and see which tournaments are *in sync*, *changed* or *conflicting*.
+- Commits use `[skip netlify]` so a score update doesn't trigger a rebuild.
+
+### One-time setup
+1. Create a fine-grained GitHub token for this repo only, with **Contents: Read and write**.
+2. In Netlify: *Site configuration → Environment variables* → add `GH_TOKEN` = the token.
+3. Deploy. `netlify.toml` swaps the placeholder in `index.html` for the token during the build, so the token is never committed to GitHub.
+
+Without `GH_TOKEN` the site still works, read-only. Note: the token ends up in the deployed page, so anyone who views the page source can find it — use a token limited to a data-only repository.

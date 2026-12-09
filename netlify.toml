@@ -1,0 +1,5 @@
+# Netlify injects the GitHub token into index.html at deploy time,
+# so it never has to be committed to the repository.
+[build]
+  publish = "."
+  command = "sed -i \"s|__GH_TOKEN__|${GH_TOKEN}|g\" index.html"
