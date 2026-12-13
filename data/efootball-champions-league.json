@@ -5,7 +5,7 @@
  "organizer": "",
  "preset": "ucl32",
  "createdAt": 1795448907803,
- "updatedAt": 1796751391015,
+ "updatedAt": 1797165740618,
  "targetTeams": 32,
  "teams": [
   {
@@ -355,7 +355,10 @@
    "color": "#a6a430",
    "pot": 4,
    "players": [
-    "bomshalli"
+    "bomshalli",
+    "beier",
+    "guirassy",
+    "bensebaini"
    ]
   }
  ],
@@ -690,15 +693,44 @@
    "leg": 1,
    "home": "tmfiukdnzpez",
    "away": "tm05tnclzpey",
-   "hg": null,
-   "ag": null,
+   "hg": 1,
+   "ag": 3,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tm05tnclzpey",
+     "player": "beier",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmfiukdnzpez",
+     "player": "suarez",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm05tnclzpey",
+     "player": "guirassy",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tm05tnclzpey",
+     "player": "bensebaini",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mewzhhz0mgv",
@@ -3011,15 +3043,51 @@
    "leg": 1,
    "home": "tmeanhpazpez",
    "away": "tmhk36cuzpez",
-   "hg": null,
-   "ag": null,
+   "hg": 0,
+   "ag": 5,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "solanke",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "marmoush",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "solanke",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "solanke",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmhk36cuzpez",
+     "player": "solanke",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mx28als0mgw",
