@@ -5,7 +5,7 @@
  "organizer": "",
  "preset": "ucl32",
  "createdAt": 1795448907803,
- "updatedAt": 1797165740618,
+ "updatedAt": 1797172559387,
  "targetTeams": 32,
  "teams": [
   {
@@ -59,7 +59,8 @@
    "pot": 1,
    "players": [
     "scamacca",
-    "krstovic"
+    "krstovic",
+    "raspadori"
    ]
   },
   {
@@ -292,7 +293,8 @@
     "pellegrini",
     "malen",
     "dybala",
-    "wesley"
+    "wesley",
+    "castro"
    ]
   },
   {
@@ -2694,15 +2696,37 @@
    "leg": 1,
    "home": "tmf52jqmzpey",
    "away": "tmcvlj3gzpf0",
-   "hg": null,
-   "ag": null,
+   "hg": 1,
+   "ag": 2,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "giroud",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcvlj3gzpf0",
+     "player": "ayase",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmf52jqmzpey",
+     "player": "manzambi",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mzab6zw0mgw",
@@ -2713,15 +2737,30 @@
    "leg": 1,
    "home": "tmcsl95czpf0",
    "away": "tm609q2hzpex",
-   "hg": null,
-   "ag": null,
+   "hg": 2,
+   "ag": 0,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "hojlund",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcsl95czpf0",
+     "player": "hojlund",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mj67m240mgw",
@@ -3024,15 +3063,51 @@
    "leg": 1,
    "home": "tmxy2zqszpez",
    "away": "tmnrip3azpez",
-   "hg": null,
-   "ag": null,
+   "hg": 4,
+   "ag": 1,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "castro",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "castro",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "malen",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmxy2zqszpez",
+     "player": "malen",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmnrip3azpez",
+     "player": "raspadori",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mry2ipe0mgw",
