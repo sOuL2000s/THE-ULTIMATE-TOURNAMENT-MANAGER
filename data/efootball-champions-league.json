@@ -5,7 +5,7 @@
  "organizer": "",
  "preset": "ucl32",
  "createdAt": 1795448907803,
- "updatedAt": 1797172559387,
+ "updatedAt": 1797361010292,
  "targetTeams": 32,
  "teams": [
   {
@@ -48,7 +48,8 @@
     "belligham",
     "mbappe",
     "camavinga",
-    "vinicius"
+    "vinicius",
+    "dumfries"
    ]
   },
   {
@@ -107,7 +108,9 @@
     "garcia",
     "gordon",
     "de jong",
-    "cubarsi"
+    "cubarsi",
+    "yamal",
+    "pedri"
    ]
   },
   {
@@ -200,7 +203,9 @@
    "color": "#5930a6",
    "pot": 3,
    "players": [
-    "pavlidis"
+    "pavlidis",
+    "duran",
+    "rafa silva"
    ]
   },
   {
@@ -337,7 +342,9 @@
    "players": [
     "schick",
     "boniface",
-    "tillman"
+    "tillman",
+    "ezekuel fernandez",
+    "own goal"
    ]
   },
   {
@@ -2345,15 +2352,93 @@
    "leg": 1,
    "home": "tmt6j4t8zpex",
    "away": "tmksk6wnzpey",
-   "hg": null,
-   "ag": null,
+   "hg": 4,
+   "ag": 7,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "dumfries",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "bellingham",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "yamal",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "mbappe",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "yamal",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "pedri",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmt6j4t8zpex",
+     "player": "vinicius",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmksk6wnzpey",
+     "player": "gordon",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "msvat7w0mgw",
@@ -2364,15 +2449,58 @@
    "leg": 1,
    "home": "tmd2rfwrzpez",
    "away": "tmcytaopzpey",
-   "hg": null,
-   "ag": null,
+   "hg": 4,
+   "ag": 2,
    "aet": false,
    "pen": null,
    "date": "",
    "time": "20:00",
    "venue": "",
    "notes": "",
-   "events": []
+   "events": [
+    {
+     "type": "goal",
+     "team": "tmd2rfwrzpez",
+     "player": "duran",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "ezekuel fernandez",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmd2rfwrzpez",
+     "player": "pavlidis",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmcytaopzpey",
+     "player": "schick",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "goal",
+     "team": "tmd2rfwrzpez",
+     "player": "rafa silva",
+     "assist": "",
+     "minute": null
+    },
+    {
+     "type": "og",
+     "team": "tmcytaopzpey",
+     "player": "own goal",
+     "assist": "",
+     "minute": null
+    }
+   ]
   },
   {
    "id": "mwvh7cd0mgw",
